@@ -1,0 +1,2 @@
+//  Gemensamma funktioner och navigation
+
